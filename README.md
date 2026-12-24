@@ -1,4 +1,5 @@
 # 🧪 Cypress E2E Automation - SauceDemo
+[![Cypress Tests - SauceDemo](https://github.com/leandrosouza25/automacao-cypress-saucedemo/actions/workflows/cypress.yml/badge.svg?branch=main)](https://github.com/leandrosouza25/automacao-cypress-saucedemo/actions/workflows/cypress.yml)
 
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
