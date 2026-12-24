@@ -8,6 +8,17 @@
 
 ---
 
+## 📊 Resultado da execução
+
+
+<img width="1137" height="124" alt="Captura de tela 2026-12-24 024706" src="https://github.com/user-attachments/assets/c1c7e201-a205-4ee7-aa9b-bcecdb1caebd" />
+
+
+
+
+
+---
+
 ## 📌 Sobre o Projeto
 
 Este projeto consiste em uma automação de testes **End-to-End (E2E)** utilizando Cypress para validar o fluxo completo de compra do e-commerce fictício SauceDemo.
